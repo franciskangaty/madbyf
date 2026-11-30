@@ -1,14 +1,23 @@
-# Environment files
+
+# ==========================================
+# Environment files and secrets
+# ==========================================
 .env
 .env.*
 **/.env
 **/.env.*
+!.env.example
+!**/.env.example
+
+# ==========================================
+# IDEs and editors
+# ==========================================
 
 # VS Code
 .vscode/
 **/.vscode/
 
-# JetBrains IDEs (IntelliJ, WebStorm, PhpStorm, PyCharm)
+# JetBrains (IntelliJ, WebStorm, PhpStorm, PyCharm)
 .idea/
 **/.idea/
 
@@ -40,32 +49,126 @@ nbproject/private/
 
 # Fleet
 .fleet/
+**/.fleet/
 
 # Cursor
 .cursor/
 **/.cursor/
 
+# ==========================================
+# AI Coding Agents
+# ==========================================
+
+# Claude Code
+.claude/
+**/.claude/
+
+# Cursor
+.cursor/
+**/.cursor/
+
+# GitHub Copilot
+.copilot/
+**/.copilot/
+
+# Windsurf
+.windsurf/
+**/.windsurf/
+
+# Trae
+.trae/
+**/.trae/
+
+# Continue
+.continue/
+**/.continue/
+
+# Gemini CLI
+.gemini/
+**/.gemini/
+
+# Aider
+.aider*
+**/.aider*
+
+# Local agent instructions
+AGENTS.local.md
+**/AGENTS.local.md
+CLAUDE.local.md
+**/CLAUDE.local.md
+GEMINI.local.md
+**/GEMINI.local.md
+
+# Agent memory and context
+.agent/
+**/.agent/
+.agents/
+**/.agents/
+.agent-memory/
+**/.agent-memory/
+.agent-cache/
+**/.agent-cache/
+.agent-context/
+**/.agent-context/
+
+# Agent logs and sessions
+.agent-logs/
+**/.agent-logs/
+.agent-sessions/
+**/.agent-sessions/
+.agent-history/
+**/.agent-history/
+*.agent.log
+*.session.json
+
+# MCP local configuration
+.mcp.local.json
+**/.mcp.local.json
+mcp.local.json
+**/mcp.local.json
+
+# Agent temporary files
+.agent-tmp/
+**/.agent-tmp/
+.agent-workspace/
+**/.agent-workspace/
+.agent-output/
+**/.agent-output/
+.agent-tasks/
+**/.agent-tasks/
+
+# ==========================================
 # OS-generated files
+# ==========================================
 .DS_Store
+**/.DS_Store
 Thumbs.db
 desktop.ini
 
-# Temporary files
+# ==========================================
+# Temporary files and logs
+# ==========================================
 *.tmp
 *.temp
 *.log
 
+# ==========================================
 # Maven
+# ==========================================
 target/
 **/target/
 
+# ==========================================
 # Gradle
+# ==========================================
 .gradle/
 **/.gradle/
 build/
 **/build/
 
+# ==========================================
 # Java compiled files
+# ==========================================
 *.class
 *.jar
 *.war
@@ -74,59 +177,76 @@ build/
 # Spring Boot generated files
 spring-boot-devtools.properties
 
+# ==========================================
+# Flutter and Dart
+# ==========================================
+
 # Flutter generated directories
 .dart_tool/
 **/.dart_tool/
 
-.flutter-plugins
-.flutter-plugins-dependencies
-
-# Flutter build output
-build/
-**/build/
-
-# Generated plugin registrants
+# Flutter plugin metadata
 .flutter-plugins
 **/.flutter-plugins
 .flutter-plugins-dependencies
 **/.flutter-plugins-dependencies
+
+# Flutter build output
+.flutter-idea/
+**/.flutter-idea/
 
 # Dart generated files
 *.g.dart
 *.freezed.dart
 *.mocks.dart
 
-# Flutter IDE metadata
-.flutter-idea/
-
-# Node dependencies
+# ==========================================
+# Node.js dependencies
+# ==========================================
 node_modules/
 **/node_modules/
 
-# TanStack Start generated files
+# ==========================================
+# TanStack Start
+# ==========================================
 .output/
 **/.output/
+.tanstack/
+**/.tanstack/
 
+# ==========================================
 # Vite
+# ==========================================
 .vite/
 **/.vite/
 
+# ==========================================
 # Build artifacts
+# ==========================================
 dist/
 **/dist/
 
-# TypeScript generated files
+# ==========================================
+# TypeScript
+# ==========================================
 *.tsbuildinfo
 
+# ==========================================
 # Framework generated directories
 .tanstack/
 **/.tanstack/
 
-# Test and coverage
+# Testing and coverage
+# ==========================================
 coverage/
 **/coverage/
 
+# ==========================================
 # Package manager caches
+# ==========================================
 .npm/
+**/.npm/
 .pnpm-store/
+**/.pnpm-store/
 .yarn/cache/
+**/.yarn/cache/
