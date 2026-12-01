@@ -1,3 +1,6 @@
 [submodule "madbyf-web"]
 	path = madbyf-web
 	url = git@github.com:franciskangaty/madbyf-web.git
+[submodule "madbyf-auth"]
+	path = madbyf-auth
+	url = git@github.com:franciskangaty/madbyf-auth.git
