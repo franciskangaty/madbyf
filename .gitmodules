@@ -16,3 +16,6 @@
 [submodule "ratel"]
 	path = ratel
 	url = git@github.com:franciskangaty/ratel.git
+[submodule "ratel-core"]
+	path = ratel-core
+	url = git@github.com:franciskangaty/ratel-core.git
