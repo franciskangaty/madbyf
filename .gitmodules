@@ -10,3 +10,6 @@
 [submodule "madbyf-sis"]
 	path = madbyf-sis
 	url = git@github.com:franciskangaty/madbyf-sis.git
+[submodule "madbyf-storage"]
+	path = madbyf-storage
+	url = git@github.com:franciskangaty/madbyf-storage.git
