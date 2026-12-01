@@ -13,3 +13,6 @@
 [submodule "madbyf-storage"]
 	path = madbyf-storage
 	url = git@github.com:franciskangaty/madbyf-storage.git
+[submodule "ratel"]
+	path = ratel
+	url = git@github.com:franciskangaty/ratel.git
