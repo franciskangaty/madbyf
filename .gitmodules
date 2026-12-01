@@ -4,3 +4,6 @@
 [submodule "madbyf-auth"]
 	path = madbyf-auth
 	url = git@github.com:franciskangaty/madbyf-auth.git
+[submodule "madbyf-search"]
+	path = madbyf-search
+	url = git@github.com:franciskangaty/madbyf-search.git
