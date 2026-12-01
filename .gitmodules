@@ -19,3 +19,6 @@
 [submodule "ratel-core"]
 	path = ratel-core
 	url = git@github.com:franciskangaty/ratel-core.git
+[submodule "ratel-lims"]
+	path = ratel-lims
+	url = git@github.com:franciskangaty/ratel-lims.git
