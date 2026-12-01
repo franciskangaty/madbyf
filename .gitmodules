@@ -7,3 +7,6 @@
 [submodule "madbyf-search"]
 	path = madbyf-search
 	url = git@github.com:franciskangaty/madbyf-search.git
+[submodule "madbyf-sis"]
+	path = madbyf-sis
+	url = git@github.com:franciskangaty/madbyf-sis.git
