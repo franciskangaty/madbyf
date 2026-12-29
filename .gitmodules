@@ -22,3 +22,36 @@
 [submodule "ratel-lims"]
 	path = ratel-lims
 	url = git@github.com:franciskangaty/ratel-lims.git
+[submodule "ratel-estate"]
+	path = ratel-estate
+	url = git@github.com:franciskangaty/ratel-estate.git
+[submodule "ratel-admin"]
+	path = ratel-admin
+	url = git@github.com:franciskangaty/ratel-admin.git
+[submodule "ratel-shop"]
+	path = ratel-shop
+	url = git@github.com:franciskangaty/ratel-shop.git
+[submodule "ratel-inventory"]
+	path = ratel-inventory
+	url = git@github.com:franciskangaty/ratel-inventory.git
+[submodule "ratel-synapse"]
+	path = ratel-synapse
+	url = git@github.com:franciskangaty/ratel-synapse.git
+[submodule "madbyf-synapse"]
+	path = madbyf-synapse
+	url = git@github.com:franciskangaty/madbyf-synapse.git
+[submodule "madbyf-asset"]
+	path = madbyf-asset
+	url = git@github.com:franciskangaty/madbyf-asset.git
+[submodule "madbyf-inventory"]
+	path = madbyf-inventory
+	url = git@github.com:franciskangaty/madbyf-inventory.git
+[submodule "madbyf-health"]
+	path = madbyf-health
+	url = git@github.com:franciskangaty/madbyf-health.git
+[submodule "madbyf-estate"]
+	path = madbyf-estate
+	url = git@github.com:franciskangaty/madbyf-estate.git
+[submodule "madbyf-marketing"]
+	path = madbyf-marketing
+	url = git@github.com:franciskangaty/madbyf-marketing.git
