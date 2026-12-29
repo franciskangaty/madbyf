@@ -100,10 +100,6 @@ GEMINI.local.md
 **/GEMINI.local.md
 
 # Agent memory and context
-.agent/
-**/.agent/
-.agents/
-**/.agents/
 .agent-memory/
 **/.agent-memory/
 .agent-cache/
