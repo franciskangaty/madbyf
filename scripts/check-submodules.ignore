@@ -1,0 +1,4 @@
+# top-level folders that hold source but are not submodules
+system
+madbyf-ai
+releases

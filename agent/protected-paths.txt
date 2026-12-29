@@ -1,0 +1,5 @@
+system/compose.yml
+.gitmodules
+.github/**
+agent/central.md
+AGENTS.md

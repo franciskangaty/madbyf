@@ -55,3 +55,6 @@
 [submodule "madbyf-marketing"]
 	path = madbyf-marketing
 	url = git@github.com:franciskangaty/madbyf-marketing.git
+[submodule "madbyf-ai"]
+	path = madbyf-ai
+	url = git@github.com:franciskangaty/madbyf-ai.git
