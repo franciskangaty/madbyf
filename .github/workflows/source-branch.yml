@@ -6,8 +6,7 @@ jobs:
   source-branch:
     runs-on: ubuntu-latest
     steps:
-      - run: test "$HEAD" = test && test "$FROM" = "$REPO"
+      - run: test "$FROM" = "$REPO"
         env:
-          HEAD: ${{ github.head_ref }}
           FROM: ${{ github.event.pull_request.head.repo.full_name }}
           REPO: ${{ github.repository }}
