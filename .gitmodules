@@ -58,3 +58,9 @@
 [submodule "madbyf-ai"]
 	path = madbyf-ai
 	url = git@github.com:franciskangaty/madbyf-ai.git
+[submodule "madbyf-finance"]
+	path = madbyf-finance
+	url = git@github.com:franciskangaty/madbyf-finance.git
+[submodule "ratel-finance"]
+	path = ratel-finance
+	url = git@github.com:franciskangaty/ratel-finance.git
