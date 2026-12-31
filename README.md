@@ -18,7 +18,7 @@ System repository holding the other Madbyf repositories.
 | `madbyf-health` | Manages health records and health services. |
 | `madbyf-inventory` | Manages stock and items; refers to estate locations by id only. |
 | `madbyf-asset` | Manages the asset register and the life cycle of assets. |
-| `madbyf-communication` | All forms of communication: messaging, video, broadcast, status and more. |
+| `madbyf-finance` | Manages finance records and financial services. |
 | `madbyf-web` | TanStack Start web app of the Madbyf institution: projects and project advertising, learning, and the blogs and articles of the institution (the "madbyf" super group in the auth service). |
 | `ratel-core` | Flutter package with the logic, state, theme, widgets and features shared by the Ratel apps. |
 | `ratel` | All-in-one cross-platform app giving users partial access to all services. |
@@ -28,7 +28,7 @@ System repository holding the other Madbyf repositories.
 | `ratel-synapse` | All-in-one cross-platform communication app. |
 | `ratel-admin` | Cross-platform app to manage policies, resources and admin authorization and access. |
 | `ratel-estate` | Cross-platform app for estate management. |
-| `ratel-communication` | Cross-platform client for the communication service. |
+| `ratel-finance` | Cross-platform client for the finance service. |
 
 ## Getting started
 

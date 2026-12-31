@@ -14,3 +14,9 @@ Read in this order, then work only through the `job` skill.
 - Vault and Kafka are defined only here (`system/compose.yml`).
 - System tests cover service state and integrations; each service keeps its own endpoint tests.
 - Only test values in seed files and `system/test.env`, never real secrets.
+
+## Git
+- Never commit or push to `main`.
+- One branch per job, from `main`: `<feature>/<ref>-<slug>`.
+- Open a pull request into `main`. Only the owner merges.
+- Never force-push a shared branch or change `.github/`.

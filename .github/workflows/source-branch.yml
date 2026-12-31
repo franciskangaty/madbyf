@@ -1,0 +1,12 @@
+name: source-branch
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  source-branch:
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "$FROM" = "$REPO"
+        env:
+          FROM: ${{ github.event.pull_request.head.repo.full_name }}
+          REPO: ${{ github.repository }}

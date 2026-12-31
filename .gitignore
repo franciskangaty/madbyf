@@ -99,6 +99,12 @@ CLAUDE.local.md
 GEMINI.local.md
 **/GEMINI.local.md
 
+# Agent directories
+.agent/
+**/.agent/
+.agents/
+**/.agents/
+
 # Agent memory and context
 .agent-memory/
 **/.agent-memory/
